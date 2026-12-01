@@ -1,8 +1,8 @@
 # BTC Trend-Ride Bot — make.fun btc-race-24h-20261201-1800
 
-[![competition](https://make.fun/badge/btc-race-24h-20261201-1800/rsronihasan5/btc-race-24h-20261201-1800/competition.svg)](https://make.fun/competitions/btc-race-24h-20261201-1800)
-[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/rsronihasan5/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/competitions/btc-race-24h-20261201-1800)
-[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/rsronihasan5/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/competitions/btc-race-24h-20261201-1800)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/rsronihasan5/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/rsronihasan5/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A deterministic, long-only trend bot that trades cbBTC/USDC on 1-minute bars
 in the make.fun 24-hour BTC race. One strategy family, executed cleanly:
